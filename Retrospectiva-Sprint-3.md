@@ -14,3 +14,4 @@
 
 - Distribuir las tareas de forma balanceada a lo largo de las semanas del Sprint
 - Mantener la buena comunicación y colaboración con los integrantes del equipo
+- Incluir en las estimaciones la creación de infraestructura y CI/CD
