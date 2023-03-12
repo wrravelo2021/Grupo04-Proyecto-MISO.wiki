@@ -14,4 +14,3 @@
 
 - Distribuir las tareas de forma balanceada a lo largo de las semanas del Sprint
 - Mantener la buena comunicación y colaboración con los integrantes del equipo
-- Empezar con el desarrollo desde los primeros días de la semana
